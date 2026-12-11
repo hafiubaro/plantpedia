@@ -1,0 +1,374 @@
+[
+  {
+    "id": "monstera",
+    "name": "Monstera",
+    "scientificName": "Monstera deliciosa",
+    "category": "foliage",
+    "description": "Tanaman merambat dari famili talas-talasan. Helai daun muda cenderung utuh; daun dewasa dapat membentuk celah dan lubang.",
+    "traits": [
+      "Daun lebar dengan belahan atau lubang saat dewasa.",
+      "Akar udara muncul dari batang dan membantu tanaman memanjat."
+    ],
+    "care": {
+      "Cahaya": "Cahaya terang tidak langsung; hindari terik yang mengenai daun dalam waktu lama.",
+      "Penyiraman": "Siram merata setelah bagian atas media mulai kering, lalu buang air dari tatakan.",
+      "Media tanam": "Pakai media gembur dengan drainase baik dan pasang penopang untuk batang."
+    },
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "order": "Alismatales",
+      "family": "Araceae",
+      "genus": "Monstera",
+      "class": "Liliopsida"
+    },
+    "source": "https://plants.ces.ncsu.edu/plants/monstera-deliciosa/",
+    "photo": {
+      "asset": "assets/photos/monstera.jpg",
+      "credit": "(c) adamrb2, some rights reserved (CC BY)",
+      "license": "cc-by",
+      "source": "https://www.inaturalist.org/photos/764930338",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764930338/medium.jpg"
+    }
+  },
+  {
+    "id": "sansevieria",
+    "name": "Lidah mertua",
+    "scientificName": "Dracaena trifasciata",
+    "category": "foliage",
+    "description": "Tanaman berumpun dengan daun tegak berbentuk pedang. Nama lama yang sering ditemukan dalam perdagangan adalah Sansevieria trifasciata.",
+    "traits": [
+      "Daun kaku memanjang dengan belang melintang.",
+      "Tumbuh berumpun dari pangkal."
+    ],
+    "care": {
+      "Cahaya": "Utamakan tempat terang; tanaman ini juga bisa bertahan pada cahaya lebih rendah.",
+      "Penyiraman": "Biarkan media kering di antara penyiraman. Kurangi penyiraman jika media mengering lambat.",
+      "Media tanam": "Pakai pot berlubang dan media yang mengalirkan air dengan cepat."
+    },
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "order": "Asparagales",
+      "family": "Asparagaceae",
+      "genus": "Dracaena",
+      "class": "Liliopsida"
+    },
+    "source": "https://plants.ces.ncsu.edu/plants/dracaena-trifasciata/",
+    "photo": {
+      "asset": "assets/photos/sansevieria.jpg",
+      "credit": "no rights reserved",
+      "license": "cc0",
+      "source": "https://www.inaturalist.org/photos/765837238",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765837238/medium.jpg"
+    }
+  },
+  {
+    "id": "krisan",
+    "name": "Krisan",
+    "scientificName": "Chrysanthemum × morifolium",
+    "category": "flower",
+    "description": "Tanaman hias berbunga majemuk. Bentuk dan warna kepala bunga beragam menurut kultivar.",
+    "traits": [
+      "Kepala bunga tersusun dari banyak bunga kecil.",
+      "Daun umumnya berlekuk dan tepinya bergerigi."
+    ],
+    "care": {
+      "Cahaya": "Pilih tempat terang yang mendapat matahari. Untuk pembungaan, hindari gangguan cahaya pada malam hari.",
+      "Penyiraman": "Periksa kelembapan media sebelum menyiram. Jaga lembap merata tanpa membuat media tergenang.",
+      "Media tanam": "Gunakan media subur berdrainase baik dan pot berlubang."
+    },
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "order": "Asterales",
+      "family": "Asteraceae",
+      "genus": "Chrysanthemum",
+      "class": "Magnoliopsida"
+    },
+    "source": "https://plants.ces.ncsu.edu/plants/chrysanthemum-x-morifolium/",
+    "photo": {
+      "asset": "assets/photos/krisan.jpg",
+      "credit": "(c) Aidan, some rights reserved (CC BY)",
+      "license": "cc-by",
+      "source": "https://www.inaturalist.org/photos/755978604",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755978604/medium.jpg"
+    }
+  },
+  {
+    "id": "hibiscus",
+    "name": "Kembang sepatu",
+    "scientificName": "Hibiscus rosa-sinensis",
+    "category": "flower",
+    "description": "Semak tropis dengan bunga mencolok. Bentuk dan warna bunga bervariasi menurut varietas.",
+    "traits": [
+      "Bunga besar dengan kolom benang sari menonjol pada bentuk bunga tunggal.",
+      "Batang berkayu; daun umumnya berwarna hijau mengilap."
+    ],
+    "care": {
+      "Cahaya": "Letakkan di matahari penuh hingga teduh sebagian. Untuk pot dalam ruangan, pilih lokasi terang.",
+      "Penyiraman": "Jaga media lembap secara merata sambil memastikan air berlebih keluar dari pot.",
+      "Media tanam": "Gunakan media subur dengan drainase baik dan beri ruang bagi semak untuk tumbuh."
+    },
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "order": "Malvales",
+      "family": "Malvaceae",
+      "genus": "Hibiscus",
+      "class": "Magnoliopsida"
+    },
+    "source": "https://plants.ces.ncsu.edu/plants/hibiscus-rosa-sinensis/",
+    "photo": {
+      "asset": "assets/photos/hibiscus.jpg",
+      "credit": "(c) Mark Costello, some rights reserved (CC BY)",
+      "license": "cc-by",
+      "source": "https://www.inaturalist.org/photos/762314094",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762314094/medium.jpg"
+    }
+  },
+  {
+    "id": "basil",
+    "name": "Basil manis",
+    "scientificName": "Ocimum basilicum",
+    "category": "food",
+    "description": "Herba aromatik dalam keluarga mint. Katalog ini menggunakan nama basil manis untuk Ocimum basilicum.",
+    "traits": [
+      "Daun umumnya berpasangan dan beraroma ketika diremas.",
+      "Tunas pucuk dapat dipangkas untuk membantu percabangan."
+    ],
+    "care": {
+      "Cahaya": "Letakkan di area bermatahari penuh.",
+      "Penyiraman": "Jaga media lembap, tetapi jangan biarkan akar tergenang.",
+      "Media tanam": "Pakai media subur dengan drainase baik. Cubit pucuk bila ingin mendorong pertumbuhan daun."
+    },
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "order": "Lamiales",
+      "family": "Lamiaceae",
+      "genus": "Ocimum",
+      "class": "Magnoliopsida"
+    },
+    "source": "https://plants.ces.ncsu.edu/plants/ocimum-basilicum/",
+    "photo": {
+      "asset": "assets/photos/basil.jpg",
+      "credit": "(c) Júlio Castellain, some rights reserved (CC BY)",
+      "license": "cc-by",
+      "source": "https://www.inaturalist.org/photos/765755947",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765755947/medium.jpg"
+    }
+  },
+  {
+    "id": "cabai",
+    "name": "Cabai dan paprika",
+    "scientificName": "Capsicum annuum",
+    "category": "food",
+    "description": "Spesies ini mencakup banyak kultivar cabai dan paprika. Bentuk buah, warna matang, dan tingkat pedas tidak sama pada semua kultivar.",
+    "traits": [
+      "Bunga umumnya kecil dan berwarna terang.",
+      "Buah bervariasi dari panjang dan ramping hingga lebar seperti paprika."
+    ],
+    "care": {
+      "Cahaya": "Pilih area terbuka dengan matahari penuh.",
+      "Penyiraman": "Siram sesuai kondisi media agar kelembapan relatif stabil dan air tidak menggenang.",
+      "Media tanam": "Gunakan tanah subur dengan drainase baik; beri penopang bila tanaman terbebani buah."
+    },
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "order": "Solanales",
+      "family": "Solanaceae",
+      "genus": "Capsicum",
+      "class": "Magnoliopsida"
+    },
+    "source": "https://plants.ces.ncsu.edu/plants/capsicum-annuum/",
+    "photo": {
+      "asset": "assets/photos/cabai.jpg",
+      "credit": "no rights reserved",
+      "license": "cc0",
+      "source": "https://www.inaturalist.org/photos/765526372",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765526372/medium.jpg"
+    }
+  },
+  {
+    "id": "aloe",
+    "name": "Lidah buaya",
+    "scientificName": "Aloe vera",
+    "category": "succulent",
+    "description": "Sukulen berdaun tebal yang membentuk roset. Cadangan air pada daunnya membantu tanaman menghadapi periode kering.",
+    "traits": [
+      "Daun tebal meruncing dengan tepi bergigi.",
+      "Anakan sering muncul di sekitar pangkal."
+    ],
+    "care": {
+      "Cahaya": "Pilih tempat terang. Biasakan secara bertahap bila tanaman akan dipindahkan ke matahari langsung.",
+      "Penyiraman": "Tunggu sampai media kering sebelum menyiram kembali.",
+      "Media tanam": "Gunakan media sukulen yang porous dan pot dengan beberapa lubang drainase."
+    },
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "order": "Asparagales",
+      "family": "Asphodelaceae",
+      "genus": "Aloe",
+      "class": "Liliopsida"
+    },
+    "source": "https://plants.ces.ncsu.edu/plants/aloe-vera/",
+    "photo": {
+      "asset": "assets/photos/aloe.jpg",
+      "credit": "(c) Galyna Mykytynets, some rights reserved (CC BY)",
+      "license": "cc-by",
+      "source": "https://www.inaturalist.org/photos/763549170",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763549170/medium.jpg"
+    }
+  },
+  {
+    "id": "echeveria",
+    "name": "Echeveria elegans",
+    "scientificName": "Echeveria elegans",
+    "category": "succulent",
+    "description": "Sukulen kecil yang membentuk roset padat. Daunnya yang berdaging tersusun mengelilingi pusat tanaman.",
+    "traits": [
+      "Roset daun umumnya hijau kebiruan dengan permukaan tampak seperti berlapis lilin.",
+      "Dapat membentuk anakan dan tangkai bunga."
+    ],
+    "care": {
+      "Cahaya": "Letakkan di lokasi terang dengan matahari penuh hingga teduh sebagian; biasakan bertahap.",
+      "Penyiraman": "Tunggu media kering sebelum menyiram kembali dan hindari genangan.",
+      "Media tanam": "Pakai pot berlubang dan campuran media sukulen yang cepat mengalirkan air."
+    },
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "order": "Saxifragales",
+      "family": "Crassulaceae",
+      "genus": "Echeveria",
+      "class": "Magnoliopsida"
+    },
+    "source": "https://plants.ces.ncsu.edu/plants/echeveria-elegans/",
+    "photo": {
+      "asset": "assets/photos/echeveria.jpg",
+      "credit": "(c) Amy Goodman, some rights reserved (CC BY)",
+      "license": "cc-by",
+      "source": "https://www.inaturalist.org/photos/715924278",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/715924278/medium.jpg"
+    }
+  },
+  {
+    "id": "mint",
+    "name": "Mint spearmint",
+    "scientificName": "Mentha spicata",
+    "category": "herb",
+    "description": "Tanaman aromatik dengan daun bertepi bergerigi.",
+    "traits": [
+      "Daun berpasangan dan beraroma segar."
+    ],
+    "care": {
+      "Cahaya": "Matahari penuh hingga naungan sebagian.",
+      "Penyiraman": "Jaga media lembap tanpa genangan.",
+      "Media tanam": "Pilih pot yang membatasi penyebaran tunas dan memiliki drainase."
+    },
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "family": "Lamiaceae",
+      "order": "Lamiales",
+      "genus": "Mentha"
+    },
+    "source": "https://plants.ces.ncsu.edu/plants/mentha-spicata/",
+    "photo": {
+      "asset": "assets/photos/mint.jpg",
+      "credit": "(c) Pedro Bernal, some rights reserved (CC BY)",
+      "license": "cc-by",
+      "source": "https://www.inaturalist.org/photos/766056085",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766056085/medium.jpg"
+    }
+  },
+  {
+    "id": "rosemary",
+    "name": "Rosemary",
+    "scientificName": "Salvia rosmarinus",
+    "category": "herb",
+    "description": "Semak aromatik dengan daun sempit dan tekstur menyerupai jarum.",
+    "traits": [
+      "Daun sempit beraroma khas."
+    ],
+    "care": {
+      "Cahaya": "Tempat terang dengan matahari langsung.",
+      "Penyiraman": "Siram saat permukaan media mulai kering.",
+      "Media tanam": "Media berdrainase baik; hindari tanah yang tergenang."
+    },
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "family": "Lamiaceae",
+      "order": "Lamiales",
+      "genus": "Salvia"
+    },
+    "source": "https://plants.ces.ncsu.edu/plants/salvia-rosmarinus/",
+    "photo": {
+      "asset": "assets/photos/rosemary.jpg",
+      "credit": "(c) Acacia, some rights reserved (CC BY)",
+      "license": "cc-by",
+      "source": "https://www.inaturalist.org/photos/765243083",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765243083/medium.jpg"
+    }
+  },
+  {
+    "id": "sirih-gading",
+    "name": "Sirih gading",
+    "scientificName": "Epipremnum aureum",
+    "category": "foliage",
+    "description": "Tanaman merambat dengan daun hijau mengilap yang sering bercorak kuning.",
+    "traits": [
+      "Daunnya sering berbentuk hati pada tanaman muda."
+    ],
+    "care": {
+      "Cahaya": "Cahaya terang tidak langsung.",
+      "Penyiraman": "Biarkan lapisan atas media mengering sebelum menyiram lagi.",
+      "Media tanam": "Gunakan pot berlubang dan media yang mengalirkan air."
+    },
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "family": "Araceae",
+      "order": "Alismatales",
+      "genus": "Epipremnum"
+    },
+    "source": "https://plants.ces.ncsu.edu/plants/epipremnum-aureum/",
+    "photo": {
+      "asset": "assets/photos/sirih-gading.jpg",
+      "credit": "(c) Bryce Watts-Parker, some rights reserved (CC BY)",
+      "license": "cc-by",
+      "source": "https://www.inaturalist.org/photos/766003785",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766003785/medium.jpg"
+    }
+  },
+  {
+    "id": "lavender",
+    "name": "Lavender Inggris",
+    "scientificName": "Lavandula angustifolia",
+    "category": "flower",
+    "description": "Semak aromatik yang membentuk tangkai bunga ungu.",
+    "traits": [
+      "Daun sempit keabu-abuan dan bunga bertangkai."
+    ],
+    "care": {
+      "Cahaya": "Cahaya matahari penuh.",
+      "Penyiraman": "Siram saat media mulai kering; hindari kelembapan berlebih.",
+      "Media tanam": "Gunakan media cepat kering dan sirkulasi udara yang baik."
+    },
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "family": "Lamiaceae",
+      "order": "Lamiales",
+      "genus": "Lavandula"
+    },
+    "source": "https://plants.ces.ncsu.edu/plants/lavandula-angustifolia/",
+    "photo": {
+      "asset": "assets/photos/lavender.jpg",
+      "credit": "(c) Margarita, some rights reserved (CC BY)",
+      "license": "cc-by",
+      "source": "https://www.inaturalist.org/photos/765248282",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765248282/medium.jpg"
+    }
+  }
+]
