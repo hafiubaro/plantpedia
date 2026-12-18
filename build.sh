@@ -21,6 +21,8 @@ curl -fsSL "$FLUTTER_URL" -o /tmp/flutter.tar.xz
 
 tar -xf /tmp/flutter.tar.xz -C /tmp
 
+git config --global --add safe.directory /tmp/flutter
+
 export PATH="/tmp/flutter/bin:$PATH"
 
 flutter config --enable-web
